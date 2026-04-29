@@ -1,0 +1,12 @@
+column,description,type,source
+province,South African province,Categorical,Cleaned from SAPS files
+year,Calendar year extracted from month,Numeric,Derived
+month_num,Month number 1-12,Numeric,Derived
+quarter,Calendar quarter 1-4,Numeric,Derived
+period,Monthly period YYYY-MM,Date/String,Derived
+crime_category,SAPS crime category,Categorical,SAPS
+crime_count,Number of reported incidents,Numeric,SAPS
+population,Provincial population estimate,Numeric,SAPS lookup list
+crime_rate_100k,"Crime count per 100,000 population",Numeric,Derived
+hotspot_flag,1 if province is in top 10% for category-month crime rate,Binary,Derived
+data_source,Source traceability note,Text,Derived
